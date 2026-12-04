@@ -1,0 +1,35 @@
+ok small 2^{4}1^{4} n = 16 k = 5 divisible by 4
+ok small 2^{5}1^{4} n = 19 k = 7 divisible by 4
+ok small 2^{5}1^{5} n = 20 k = 7 divisible by 4
+ok small 2^{6}1^{5} n = 23 k = 5 divisible by 4
+ok small 2^{7}1^{5} n = 26 k = 6 divisible by 4
+ok small 2^{8}1^{5} n = 29 k = 6 divisible by 4
+ok small 2^{9}1^{5} n = 32 k = 6 divisible by 4
+ok small 2^{10}1^{5} n = 35 k = 6 divisible by 4
+ok small 2^{3}1^{8} n = 17 k = 6 divisible by 4
+ok small 2^{4}1^{8} n = 20 k = 7 divisible by 4
+ok small 2^{8}1^{8} n = 32 k = 6 divisible by 8
+ok 8div n=15 3^{1} 1^{8} n = 15 k = 4 divisible by 8
+ok 8div n=15 2^{5} n = 15 k = 4 divisible by 8
+ok 8div n=16 1^{16} n = 16 k = 5 divisible by 8
+ok 8div n=30 3^{2} 1^{16} n = 30 k = 8 divisible by 8
+ok 8div n=30 3^{1} 2^{5} 1^{8} n = 30 k = 8 divisible by 8
+ok 8div n=30 2^{10} n = 30 k = 8 divisible by 8
+ok 8div n=31 3^{1} 2^{8} n = 31 k = 5 divisible by 8
+ok 8div n=31 2^{9} 1^{4} n = 31 k = 5 divisible by 8
+ok 8div n=45 3^{3} 2^{8} n = 45 k = 8 divisible by 8
+ok 8div n=45 3^{2} 2^{9} 1^{4} n = 45 k = 8 divisible by 8
+ok 8div n=45 3^{1} 2^{10} 1^{8} n = 45 k = 9 divisible by 8
+ok 8div n=45 2^{15} n = 45 k = 9 divisible by 8
+ok 8div n=46 3^{2} 2^{8} 1^{8} n = 46 k = 8 divisible by 8
+ok 8div n=46 3^{1} 2^{13} n = 46 k = 9 divisible by 8
+ok 8div n=46 2^{14} 1^{4} n = 46 k = 9 divisible by 8
+ok 8div n=47 3^{2} 2^{9} 1^{6} n = 47 k = 6 divisible by 8
+ok 8div n=47 3^{1} 2^{12} 1^{4} n = 47 k = 6 divisible by 8
+ok 8div n=47 2^{14} 1^{5} n = 47 k = 6 divisible by 8
+ok 8div n=48 3^{1} 2^{11} 1^{8} n = 48 k = 7 divisible by 8
+ok 8div n=48 2^{16} n = 48 k = 6 divisible by 8
+ok 8div n=49 2^{14} 1^{7} n = 49 k = 8 divisible by 8
+ok 8div n=50 2^{10} 1^{20} n = 50 k = 8 divisible by 8
+ok 8div n=51 2^{17} n = 51 k = 8 divisible by 8
+rows verified: 34

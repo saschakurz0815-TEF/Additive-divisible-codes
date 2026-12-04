@@ -1,0 +1,5 @@
+(q,h,Delta)=(3,3,243): 18 generators, equal to eq_N_243: True
+(q,h,Delta)=(3,2,243): 29 generators, equal to eq_N_243: True
+Frobenius number of <6,7,15>: 23
+F_{2,2,1} = 29
+(q,h,j)=(5,5,3): formula mismatches 0 [1.2s]

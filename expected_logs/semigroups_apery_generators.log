@@ -1,0 +1,32 @@
+== Theorem thm_apery_qhj and Corollary cor_gens_qhj: Equation (eq_apery_qhj) and G_q^{h,j} = minimal generators
+(q,h,j)=(2,3,1): formula mismatches 0; |G|=5 (stated count 5); minimal generators 5; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(2,4,1): formula mismatches 0; |G|=5 (stated count 5); minimal generators 5; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(2,4,2): formula mismatches 0; |G|=11 (stated count 11); minimal generators 10; G minus generators [337]; generators minus G []  [0.0s]
+(q,h,j)=(2,5,2): formula mismatches 0; |G|=11 (stated count 11); minimal generators 11; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(2,6,2): formula mismatches 0; |G|=11 (stated count 11); minimal generators 11; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(2,7,2): formula mismatches 0; |G|=11 (stated count 11); minimal generators 11; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(3,3,1): formula mismatches 0; |G|=7 (stated count 7); minimal generators 7; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(3,4,2): formula mismatches 0; |G|=25 (stated count 25); minimal generators 25; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(3,5,2): formula mismatches 0; |G|=25 (stated count 25); minimal generators 25; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(3,5,3): formula mismatches 0; |G|=97 (stated count 97); minimal generators 96; G minus generators [65854]; generators minus G []  [0.1s]
+(q,h,j)=(3,6,3): formula mismatches 0; |G|=97 (stated count 97); minimal generators 97; G minus generators []; generators minus G []  [0.7s]
+(q,h,j)=(4,4,2): formula mismatches 0; |G|=45 (stated count 45); minimal generators 45; G minus generators []; generators minus G []  [0.0s]
+(q,h,j)=(4,5,2): formula mismatches 0; |G|=45 (stated count 45); minimal generators 45; G minus generators []; generators minus G []  [0.5s]
+(q,h,j)=(4,5,3): formula mismatches 0; |G|=237 (stated count 237); minimal generators 237; G minus generators []; generators minus G []  [12.0s]
+(q,h,j)=(5,4,2): formula mismatches 0; |G|=71 (stated count 71); minimal generators 71; G minus generators []; generators minus G []  [0.6s]
+== Remark rem_N_qh3: q=2, j=3, 6<=h<=8: 19 generators of the stated form
+h=6: 19 generators, equal to the stated set (19 elements): True
+h=7: 19 generators, equal to the stated set (19 elements): True
+h=8: 19 generators, equal to the stated set (19 elements): True
+== Remark rem_apery_nonminimal: j >= q+1: Equation (eq_apery_qhj) fails for 16 residues, (q,j)=(2,3), 5<=h<=15
+h=5: 16 residues
+h=6: 16 residues
+h=7: 16 residues
+h=8: 16 residues
+h=9: 16 residues
+h=10: 16 residues
+h=11: 16 residues
+h=12: 16 residues
+h=13: 16 residues
+h=14: 16 residues
+h=15: 16 residues

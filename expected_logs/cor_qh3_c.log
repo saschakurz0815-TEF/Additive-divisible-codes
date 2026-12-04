@@ -1,0 +1,3 @@
+g=1: 235460 parameter tuples (q,h,c,d,e), failures: 0
+g=2: 1483 stated tuples (q,c,d,e), without solution: 0
+g=2: excluded tuples for which the search nevertheless finds parameters: []

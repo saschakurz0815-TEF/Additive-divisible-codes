@@ -1,0 +1,18 @@
+(2, 4, 192, 608) n ok cong ok [32, 224] gcd of the weights 192
+(2, 4, 24, 73) n ok cong ok [1, 25, 49] gcd of the weights 24
+(2, 4, 24, 76) n ok cong ok [4, 28] gcd of the weights 24
+(2, 4, 48, 146) n ok cong ok [2, 50, 98] gcd of the weights 48
+(2, 4, 48, 152) n ok cong ok [8, 56] gcd of the weights 48
+(2, 4, 96, 304) n ok cong ok [16, 112] gcd of the weights 96
+(3, 3, 117, 469) n ok cong ok [1, 118, 352] gcd of the weights 117
+(3, 3, 117, 470) n ok cong ok [2, 119, 236] gcd of the weights 117
+(3, 4, 180, 721) n ok cong ok [1, 181, 361] gcd of the weights 180
+(4, 3, 112, 227) n ok cong ok [3, 115] gcd of the weights 112
+(4, 3, 192, 584) n ok cong ok [8, 200] gcd of the weights 192
+(4, 3, 24, 73) n ok cong ok [1, 25] gcd of the weights 24
+(4, 3, 48, 146) n ok cong ok [2, 50] gcd of the weights 48
+(4, 3, 56, 227) n ok cong ok [3, 59] gcd of the weights 56
+(4, 3, 56, 284) n ok cong ok [4, 60] gcd of the weights 56
+(4, 3, 96, 292) n ok cong ok [4, 100] gcd of the weights 96
+(4, 3, 3, 73) n ok cong ok [1, 13] gcd of the weights 12
+(4, 3, 7, 142) n ok cong ok [2, 30] gcd of the weights 28

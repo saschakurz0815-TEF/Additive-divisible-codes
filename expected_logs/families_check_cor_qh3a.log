@@ -1,0 +1,7 @@
+(q,h)=(2,2) a=0 b=1 rho=1: n=81 d=16 enumerator={16: 3, 32: 4, 48: 24, 80: 32} spanning=True
+(q,h)=(2,2) a=1 b=1 rho=3: n=83 d=16 enumerator={16: 1, 32: 2, 48: 28, 80: 32} spanning=True
+(q,h)=(2,3) a=0 b=1 rho=1: n=161 d=32 enumerator={32: 7, 64: 8, 96: 48, 160: 192} spanning=True
+(q,h)=(2,3) a=1 b=1 rho=3: n=163 d=32 enumerator={32: 1, 64: 6, 96: 56, 160: 192} spanning=True
+(q,h)=(3,2) a=0 b=1 rho=1: n=568 d=81 enumerator={81: 8, 243: 18, 405: 216, 567: 486} spanning=True
+(q,h)=(3,2) a=1 b=2 rho=5: n=572 d=162 enumerator={162: 2, 243: 6, 324: 18, 405: 216, 567: 486} spanning=True
+ALL OK

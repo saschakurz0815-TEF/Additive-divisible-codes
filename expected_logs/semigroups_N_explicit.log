@@ -1,0 +1,13 @@
+l=1: 2 generators (search bound 13), equal to the explicit set: True, count formula 2: True
+l=2: 2 generators (search bound 30), equal to the explicit set: True, count formula 2: True
+l=3: 4 generators (search bound 70), equal to the explicit set: True, count formula 4: True
+l=4: 4 generators (search bound 161), equal to the explicit set: True, count formula 4: True
+l=5: 8 generators (search bound 364), equal to the explicit set: True, count formula 8: True
+l=6: 8 generators (search bound 812), equal to the explicit set: True, count formula 8: True
+l=7: 15 generators (search bound 1793), equal to the explicit set: True, count formula 15: True
+l=8: 15 generators (search bound 3926), equal to the explicit set: True, count formula 15: True
+l=9: 26 generators (search bound 8534), equal to the explicit set: True, count formula 26: True
+l=10: 26 generators (search bound 18433), equal to the explicit set: True, count formula 26: True
+l=11: 42 generators (search bound 39596), equal to the explicit set: True, count formula 42: True
+l=12: 42 generators (search bound 84652), equal to the explicit set: True, count formula 42: True
+all l in 1..12 agree with Theorem thm_N_explicit

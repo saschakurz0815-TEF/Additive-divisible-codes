@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Sascha Kurz
+
+The data files of this repository are licensed under the Creative Commons
+Attribution 4.0 International License. You may share and adapt the data for any
+purpose, including commercially, provided that you give appropriate credit,
+link to the license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The data files are
+  - everything in the directories data/ and raw/ (output files of LinCode),
+  - all *.txt, *.tsv and *.json files in the other directories (sets, codes and tables),
+  - the logs in expected_logs/.
+All other files (scripts, README.md, run_all.sh) are covered by the MIT license in the file LICENSE.

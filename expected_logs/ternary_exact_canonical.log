@@ -1,0 +1,113 @@
+n=9 k=1: 1 codes, 1 canonical, table 1
+n=9: 1 of 1 codes canonical
+n=12 k=2: 1 codes, 1 canonical, table 1
+n=12: 1 of 1 codes canonical
+n=13 k=3: 1 codes, 1 canonical, table 1
+n=13: 1 of 1 codes canonical
+n=18 k=1: 1 codes, 1 canonical, table 1
+n=18 k=2: 1 codes, 1 canonical, table 1
+n=18: 2 of 2 codes canonical
+n=21 k=2: 1 codes, 1 canonical, table 1
+n=21 k=3: 1 codes, 1 canonical, table 1
+n=21: 2 of 2 codes canonical
+n=22 k=3: 1 codes, 1 canonical, table 1
+n=22 k=4: 1 codes, 1 canonical, table 1
+n=22: 2 of 2 codes canonical
+n=24 k=2: 1 codes, 1 canonical, table 1
+n=24 k=3: 1 codes, 1 canonical, table 1
+n=24 k=4: 1 codes, 1 canonical, table 1
+n=24: 3 of 3 codes canonical
+n=25 k=3: 1 codes, 1 canonical, table 1
+n=25 k=4: 1 codes, 1 canonical, table 1
+n=25 k=5: 1 codes, 1 canonical, table 1
+n=25: 3 of 3 codes canonical
+n=26 k=3: 1 codes, 1 canonical, table 1
+n=26 k=4: 1 codes, 1 canonical, table 1
+n=26 k=5: 1 codes, 1 canonical, table 1
+n=26 k=6: 1 codes, 1 canonical, table 1
+n=26: 4 of 4 codes canonical
+n=27 k=1: 1 codes, 1 canonical, table 1
+n=27 k=2: 2 codes, 2 canonical, table 2
+n=27 k=3: 3 codes, 1 canonical, table 3
+n=27 k=4: 3 codes, 0 canonical, table 3
+n=27 k=5: 1 codes, 0 canonical, table 1
+n=27: 4 of 10 codes canonical
+n=30 k=2: 2 codes, 2 canonical, table 2
+n=30 k=3: 4 codes, 3 canonical, table 4
+n=30 k=4: 3 codes, 1 canonical, table 3
+n=30: 6 of 9 codes canonical
+n=31 k=3: 2 codes, 2 canonical, table 2
+n=31 k=4: 3 codes, 3 canonical, table 3
+n=31 k=5: 1 codes, 1 canonical, table 1
+n=31: 6 of 6 codes canonical
+n=33 k=2: 1 codes, 1 canonical, table 1
+n=33 k=3: 5 codes, 4 canonical, table 5
+n=33 k=4: 5 codes, 3 canonical, table 5
+n=33 k=5: 3 codes, 1 canonical, table 3
+n=33: 9 of 14 codes canonical
+n=34 k=3: 2 codes, 2 canonical, table 2
+n=34 k=4: 5 codes, 5 canonical, table 5
+n=34 k=5: 4 codes, 4 canonical, table 4
+n=34 k=6: 1 codes, 1 canonical, table 1
+n=34: 12 of 12 codes canonical
+n=35 k=3: 1 codes, 1 canonical, table 1
+n=35 k=4: 4 codes, 4 canonical, table 4
+n=35 k=5: 4 codes, 4 canonical, table 4
+n=35 k=6: 3 codes, 3 canonical, table 3
+n=35 k=7: 1 codes, 1 canonical, table 1
+n=35: 13 of 13 codes canonical
+n=36 k=1: 1 codes, 1 canonical, table 1
+n=36 k=2: 4 codes, 4 canonical, table 4
+n=36 k=3: 10 codes, 6 canonical, table 10
+n=36 k=4: 22 codes, 6 canonical, table 22
+n=36 k=5: 13 codes, 2 canonical, table 13
+n=36 k=6: 4 codes, 1 canonical, table 4
+n=36: 20 of 54 codes canonical
+n=37 k=3: 2 codes, 2 canonical, table 2
+n=37 k=4: 7 codes, 6 canonical, table 7
+n=37 k=5: 10 codes, 8 canonical, table 10
+n=37 k=6: 3 codes, 3 canonical, table 3
+n=37 k=7: 1 codes, 1 canonical, table 1
+n=37: 20 of 23 codes canonical
+n=38 k=3: 1 codes, 1 canonical, table 1
+n=38 k=4: 6 codes, 5 canonical, table 6
+n=38 k=5: 12 codes, 10 canonical, table 12
+n=38 k=6: 10 codes, 8 canonical, table 10
+n=38 k=7: 3 codes, 3 canonical, table 3
+n=38 k=8: 1 codes, 1 canonical, table 1
+n=38: 28 of 33 codes canonical
+n=39 k=2: 3 codes, 3 canonical, table 3
+n=39 k=3: 15 codes, 10 canonical, table 15
+n=39 k=4: 34 codes, 8 canonical, table 34
+n=39 k=5: 41 codes, 8 canonical, table 41
+n=39 k=6: 23 codes, 9 canonical, table 23
+n=39 k=7: 8 codes, 5 canonical, table 8
+n=39 k=8: 2 codes, 2 canonical, table 2
+n=39 k=9: 1 codes, 1 canonical, table 1
+n=39: 46 of 127 codes canonical
+n=40 k=3: 6 codes, 4 canonical, table 6
+n=40 k=4: 25 codes, 9 canonical, table 25
+n=40 k=5: 40 codes, 5 canonical, table 40
+n=40 k=6: 30 codes, 1 canonical, table 30
+n=40 k=7: 10 codes, 0 canonical, table 10
+n=40 k=8: 1 codes, 0 canonical, table 1
+n=40: 19 of 112 codes canonical
+n=42 k=2: 2 codes, 2 canonical, table 2
+n=42 k=3: 17 codes, 13 canonical, table 17
+n=42 k=4: 52 codes, 17 canonical, table 52
+n=42 k=5: 44 codes, 6 canonical, table 44
+n=42 k=6: 15 codes, 1 canonical, table 15
+n=42: 39 of 130 codes canonical
+n=43 k=3: 6 codes, 5 canonical, table 6
+n=43 k=4: 32 codes, 22 canonical, table 32
+n=43 k=5: 40 codes, 24 canonical, table 40
+n=43 k=6: 16 codes, 8 canonical, table 16
+n=43 k=7: 3 codes, 1 canonical, table 3
+n=43: 60 of 97 codes canonical
+n=44 k=3: 2 codes, 2 canonical, table 2
+n=44 k=4: 14 codes, 14 canonical, table 14
+n=44 k=5: 22 codes, 22 canonical, table 22
+n=44 k=6: 17 codes, 17 canonical, table 17
+n=44 k=7: 6 codes, 6 canonical, table 6
+n=44 k=8: 1 codes, 1 canonical, table 1
+n=44: 62 of 62 codes canonical

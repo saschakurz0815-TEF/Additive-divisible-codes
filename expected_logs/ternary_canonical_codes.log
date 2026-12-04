@@ -1,0 +1,110 @@
+n=9 k=1: canonical classes 1, in LinCode file 1, table 1
+n=9: 1 canonical classes in total
+n=12 k=2: canonical classes 1, in LinCode file 1, table 1
+n=12: 1 canonical classes in total
+n=13 k=3: canonical classes 1, in LinCode file 1, table 1
+n=13: 1 canonical classes in total
+n=18 k=1: canonical classes 1, in LinCode file 1, table 1
+n=18 k=2: canonical classes 1, in LinCode file 1, table 1
+n=18: 2 canonical classes in total
+n=21 k=2: canonical classes 1, in LinCode file 1, table 1
+n=21 k=3: canonical classes 1, in LinCode file 1, table 1
+n=21: 2 canonical classes in total
+n=22 k=3: canonical classes 1, in LinCode file 1, table 1
+n=22 k=4: canonical classes 1, in LinCode file 1, table 1
+n=22: 2 canonical classes in total
+n=24 k=2: canonical classes 1, in LinCode file 1, table 1
+n=24 k=3: canonical classes 1, in LinCode file 1, table 1
+n=24 k=4: canonical classes 1, in LinCode file 1, table 1
+n=24: 3 canonical classes in total
+n=25 k=3: canonical classes 1, in LinCode file 1, table 1
+n=25 k=4: canonical classes 1, in LinCode file 1, table 1
+n=25 k=5: canonical classes 1, in LinCode file 1, table 1
+n=25: 3 canonical classes in total
+n=26 k=3: canonical classes 1, in LinCode file 1, table 1
+n=26 k=4: canonical classes 1, in LinCode file 1, table 1
+n=26 k=5: canonical classes 1, in LinCode file 1, table 1
+n=26 k=6: canonical classes 1, in LinCode file 1, table 1
+n=26: 4 canonical classes in total
+n=27 k=1: canonical classes 1, in LinCode file 1, table 1
+n=27 k=2: canonical classes 2, in LinCode file 2, table 2
+n=27 k=3: canonical classes 1, in LinCode file 1, table 3
+n=27: 4 canonical classes in total
+n=30 k=2: canonical classes 2, in LinCode file 2, table 2
+n=30 k=3: canonical classes 3, in LinCode file 3, table 4
+n=30 k=4: canonical classes 1, in LinCode file 1, table 3
+n=30: 6 canonical classes in total
+n=31 k=3: canonical classes 2, in LinCode file 2, table 2
+n=31 k=4: canonical classes 3, in LinCode file 3, table 3
+n=31 k=5: canonical classes 1, in LinCode file 1, table 1
+n=31: 6 canonical classes in total
+n=33 k=2: canonical classes 1, in LinCode file 1, table 1
+n=33 k=3: canonical classes 4, in LinCode file 4, table 5
+n=33 k=4: canonical classes 3, in LinCode file 3, table 5
+n=33 k=5: canonical classes 1, in LinCode file 1, table 3
+n=33: 9 canonical classes in total
+n=34 k=3: canonical classes 2, in LinCode file 2, table 2
+n=34 k=4: canonical classes 5, in LinCode file 5, table 5
+n=34 k=5: canonical classes 4, in LinCode file 4, table 4
+n=34 k=6: canonical classes 1, in LinCode file 1, table 1
+n=34: 12 canonical classes in total
+n=35 k=3: canonical classes 1, in LinCode file 1, table 1
+n=35 k=4: canonical classes 4, in LinCode file 4, table 4
+n=35 k=5: canonical classes 4, in LinCode file 4, table 4
+n=35 k=6: canonical classes 3, in LinCode file 3, table 3
+n=35 k=7: canonical classes 1, in LinCode file 1, table 1
+n=35: 13 canonical classes in total
+n=36 k=1: canonical classes 1, in LinCode file 1, table 1
+n=36 k=2: canonical classes 4, in LinCode file 4, table 4
+n=36 k=3: canonical classes 6, in LinCode file 6, table 10
+n=36 k=4: canonical classes 6, in LinCode file 6, table 22
+n=36 k=5: canonical classes 2, in LinCode file 2, table 13
+n=36 k=6: canonical classes 1, in LinCode file 1, table 4
+n=36: 20 canonical classes in total
+n=37 k=3: canonical classes 2, in LinCode file 2, table 2
+n=37 k=4: canonical classes 6, in LinCode file 6, table 7
+n=37 k=5: canonical classes 8, in LinCode file 8, table 10
+n=37 k=6: canonical classes 3, in LinCode file 3, table 3
+n=37 k=7: canonical classes 1, in LinCode file 1, table 1
+n=37: 20 canonical classes in total
+n=38 k=3: canonical classes 1, in LinCode file 1, table 1
+n=38 k=4: canonical classes 5, in LinCode file 5, table 6
+n=38 k=5: canonical classes 10, in LinCode file 10, table 12
+n=38 k=6: canonical classes 8, in LinCode file 8, table 10
+n=38 k=7: canonical classes 3, in LinCode file 3, table 3
+n=38 k=8: canonical classes 1, in LinCode file 1, table 1
+n=38: 28 canonical classes in total
+n=39 k=2: canonical classes 3, in LinCode file 3, table 3
+n=39 k=3: canonical classes 10, in LinCode file 10, table 15
+n=39 k=4: canonical classes 8, in LinCode file 8, table 34
+n=39 k=5: canonical classes 8, in LinCode file 8, table 41
+n=39 k=6: canonical classes 9, in LinCode file 9, table 23
+n=39 k=7: canonical classes 5, in LinCode file 5, table 8
+n=39 k=8: canonical classes 2, in LinCode file 2, table 2
+n=39 k=9: canonical classes 1, in LinCode file 1, table 1
+n=39: 46 canonical classes in total
+n=40 k=3: canonical classes 4, in LinCode file 4, table 6
+n=40 k=4: canonical classes 9, in LinCode file 9, table 25
+n=40 k=5: canonical classes 5, in LinCode file 5, table 40
+n=40 k=6: canonical classes 1, in LinCode file 1, table 30
+n=40: 19 canonical classes in total
+n=42 k=2: canonical classes 2, in LinCode file 2, table 2
+n=42 k=3: canonical classes 13, in LinCode file 13, table 17
+n=42 k=4: canonical classes 17, in LinCode file 17, table 52
+n=42 k=5: canonical classes 6, in LinCode file 6, table 44
+n=42 k=6: canonical classes 1, in LinCode file 1, table 15
+n=42: 39 canonical classes in total
+n=43 k=3: canonical classes 5, in LinCode file 5, table 6
+n=43 k=4: canonical classes 22, in LinCode file 22, table 32
+n=43 k=5: canonical classes 24, in LinCode file 24, table 40
+n=43 k=6: canonical classes 8, in LinCode file 8, table 16
+n=43 k=7: canonical classes 1, in LinCode file 1, table 3
+n=43: 60 canonical classes in total
+n=44 k=3: canonical classes 2, in LinCode file 2, table 2
+n=44 k=4: canonical classes 14, in LinCode file 14, table 14
+n=44 k=5: canonical classes 22, in LinCode file 22, table 22
+n=44 k=6: canonical classes 17, in LinCode file 17, table 17
+n=44 k=7: canonical classes 6, in LinCode file 6, table 6
+n=44 k=8: canonical classes 1, in LinCode file 1, table 1
+n=44: 62 canonical classes in total
+ALL CANONICAL CODES FOUND IN THE FILES

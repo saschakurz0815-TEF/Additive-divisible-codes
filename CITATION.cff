@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the paper."
+title: "Ancillary files for: Divisible additive codes"
+type: software
+authors:
+  - family-names: Kurz
+    given-names: Sascha
+    affiliation: "University of Bayreuth"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Divisible additive codes"
+  authors:
+    - family-names: Kurz
+      given-names: Sascha
+  year: 2026

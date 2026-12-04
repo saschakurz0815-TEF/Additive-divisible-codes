@@ -1,0 +1,26 @@
+thm_C q=2 h=2 c=1: n=25 d=8 enumerator={8: 3, 16: 12, 24: 16} spanning=True ok
+ring_family q=2 h=2 c=1: n=29 d=8 enumerator={8: 3, 24: 28} spanning=True ok
+ring_family q=2 h=2 c=2: n=30 d=16 enumerator={16: 3, 24: 28} spanning=True ok
+thm_C q=2 h=3 c=1: n=49 d=16 enumerator={16: 7, 32: 24, 48: 96} spanning=True ok
+plus_q2 q=2 h=3 c=1: n=53 d=16 enumerator={16: 3, 32: 4, 48: 120} spanning=True ok
+ring_family q=2 h=3 c=1: n=121 d=16 enumerator={16: 7, 112: 120} spanning=True ok
+ring_family q=2 h=3 c=2: n=122 d=32 enumerator={32: 7, 112: 120} spanning=True ok
+ring_family q=2 h=3 c=3: n=123 d=48 enumerator={48: 7, 112: 120} spanning=True ok
+ring_family q=2 h=3 c=4: n=124 d=64 enumerator={64: 7, 112: 120} spanning=True ok
+ring_family q=2 h=3 c=5: n=125 d=80 enumerator={80: 7, 112: 120} spanning=True ok
+ring_family q=2 h=3 c=6: n=126 d=96 enumerator={96: 7, 112: 120} spanning=True ok
+thm_C q=3 h=2 c=1: n=109 d=27 enumerator={27: 8, 81: 72, 108: 162} spanning=True ok
+thm_C q=3 h=2 c=2: n=110 d=54 enumerator={54: 8, 81: 72, 108: 162} spanning=True ok
+ring_family q=3 h=2 c=1: n=118 d=27 enumerator={27: 8, 108: 234} spanning=True ok
+ring_family q=3 h=2 c=2: n=119 d=54 enumerator={54: 8, 108: 234} spanning=True ok
+ring_family q=3 h=2 c=3: n=120 d=81 enumerator={81: 8, 108: 234} spanning=True ok
+thm_C q=4 h=2 c=1: n=321 d=64 enumerator={64: 15, 256: 240, 320: 768} spanning=True ok
+thm_C q=4 h=2 c=2: n=322 d=128 enumerator={128: 15, 256: 240, 320: 768} spanning=True ok
+thm_C q=4 h=2 c=3: n=323 d=192 enumerator={192: 15, 256: 240, 320: 768} spanning=True ok
+ring_family q=4 h=2 c=1: n=337 d=64 enumerator={64: 15, 320: 1008} spanning=True ok
+ring_family q=4 h=2 c=2: n=338 d=128 enumerator={128: 15, 320: 1008} spanning=True ok
+ring_family q=4 h=2 c=3: n=339 d=192 enumerator={192: 15, 320: 1008} spanning=True ok
+ring_family q=4 h=2 c=4: n=340 d=256 enumerator={256: 15, 320: 1008} spanning=True ok
+thm_C q=2 h=4 c=1: n=97 d=32 enumerator={32: 15, 64: 48, 96: 448} spanning=True ok
+plus_q2_general q=2 h=4 c=1: n=101 d=32 enumerator={32: 3, 64: 12, 96: 496} spanning=True ok
+ALL OK

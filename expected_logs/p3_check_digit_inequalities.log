@@ -1,0 +1,11 @@
+identities, N <= p^{r+2}/(p+1), C bounds: ok
+digits unique: ok
+div lemma inequality: ok
+ p=3,r=1 direct values: [Fraction(1, 1), Fraction(4, 1)]
+ p=2 r=2 pattern (0,1,1): 5 < 8
+ p=2 small r max Q: [(1, Fraction(1, 1), Fraction(3, 1)), (2, Fraction(11, 3), Fraction(5, 1)), (3, Fraction(23, 7), Fraction(9, 1))]
+ p=3 small r max Q: [(3, Fraction(266, 23), Fraction(15, 1)), (4, Fraction(1276, 61), Fraction(42, 1)), (5, Fraction(766, 37), Fraction(123, 1))]
+ p=3 r=1: []
+ p=3 r=2: [((1, 0, 2), Fraction(31, 4)), ((2, 0, 2), Fraction(88, 7))]
+ p=3 r=3 #patterns c0>=1: 17 max 266/23
+ALL OK
